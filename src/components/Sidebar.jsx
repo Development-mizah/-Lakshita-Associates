@@ -14,7 +14,7 @@ const navItems = [
 export default function Sidebar({ active, onNavigate, collapsed, onToggle }) {
   const { theme } = useTheme();
   return (
-    <aside className="fixed left-0 top-0 h-full flex flex-col z-40 transition-all duration-300"
+    <aside className="fixed left-0 top-0 h-full flex flex-col z-50 transition-all duration-300"
       style={{ background: theme.sidebar, width: collapsed ? '72px' : '240px' }}>
       <div className="px-4 py-5 border-b flex items-center justify-between" style={{ borderColor: 'rgba(255,255,255,0.1)' }}>
         {!collapsed ? (
