@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #F8F4EE;
+  color: #0B1F3A;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #e8e0d4; }
+::-webkit-scrollbar-thumb { background: #C8993A; border-radius: 3px; }
